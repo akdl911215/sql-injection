@@ -1,0 +1,15 @@
+{
+  "name": "sql-injection",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node init_db.js && node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  }
+}
